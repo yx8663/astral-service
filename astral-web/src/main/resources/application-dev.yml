@@ -55,7 +55,17 @@ astral:
   # 本地资源目录
   uploadDir: "D:/java/astral-service/static"
   # 又拍云资源目录
-#  uploadDir: "/static"
+  #  uploadDir: "/static"
+  ai:
+    # provider 用于标识服务。自定义服务需指定 base-url 和 model。
+    provider: ${ASTRAL_AI_PROVIDER:openai}
+    # responses 或 chat_completions。留空时 openai 使用前者，其他服务使用后者。
+    chat-mode: ${ASTRAL_AI_CHAT_MODE:}
+    base-url: ${ASTRAL_AI_BASE_URL:}
+    model: ${ASTRAL_AI_MODEL:}
+    api-key: ${ASTRAL_AI_API_KEY:}
+    visual-mode: ${ASTRAL_AI_VISUAL_MODE:}
+    file-mode: ${ASTRAL_AI_FILE_MODE:}
 revit:
   address: "127.0.0.1"
   port: "8081"
